@@ -1,0 +1,24 @@
+{
+  "architectures": [
+    "GPT3Custom"
+  ],
+  "model_type": "gpt2",
+  "vocab_size": 64000,
+  "n_embd": 2048,
+  "n_layer": 24,
+  "n_head": 16,
+  "n_inner": 8192,
+  "n_positions": 4096,
+  "n_ctx": 4096,
+  "layer_norm_epsilon": 1e-05,
+  "activation_function": "gelu_new",
+  "tie_word_embeddings": true,
+  "add_cross_attention": false,
+  "scale_attn_by_inverse_layer_idx": false,
+  "reorder_and_upcast_attn": false,
+  "torch_dtype": "bfloat16",
+  "bos_token_id": 1,
+  "eos_token_id": 2,
+  "pad_token_id": 2,
+  "transformers_version": "4.46.0"
+}

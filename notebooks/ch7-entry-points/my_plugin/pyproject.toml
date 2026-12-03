@@ -1,0 +1,17 @@
+[project]
+name = "my-plugin"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ChenGang", email = "chengang@win.local" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
+
+[project.entry-points."my_software.plugins"]
+greet = "my_plugin:register"

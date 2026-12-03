@@ -16,7 +16,7 @@
 
 ## 代码
 
-示例代码位于 [`notebooks/`](https://github.com/chengang/llm123/tree/main/notebooks) 目录
+示例代码位于 [`notebooks`](https://github.com/chengang/llm123/tree/main/notebooks) 目录
 
 ## 致谢
 
